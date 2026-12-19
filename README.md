@@ -39,6 +39,6 @@ I build software and interactive 3D experiences. My projects range from small Wi
 
 <p align="center">
   <a href="https://github.com/almlykysyf0-dot/saif-3d">3D studio on GitHub</a> &nbsp; · &nbsp;
-  <a href="https://almlykysyf0-dot.github.io/saif-3d/cv/Saif-Al-Mulaiki-AR.pdf">السيرة العربية PDF</a> &nbsp; · &nbsp;
-  <a href="https://almlykysyf0-dot.github.io/saif-3d/cv/Saif-Al-Mulaiki-EN.pdf">CV PDF</a>
+  <a href="https://github.com/almlykysyf0-dot/saif-3d/blob/main/cv/Saif-Al-Mulaiki-AR.pdf">السيرة العربية PDF</a> &nbsp; · &nbsp;
+  <a href="https://github.com/almlykysyf0-dot/saif-3d/blob/main/cv/Saif-Al-Mulaiki-EN.pdf">English CV PDF</a>
 </p>
