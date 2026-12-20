@@ -1,7 +1,27 @@
 <a href="https://saif-al-mulaiki.velvetgame5.chatgpt.site/"><img width="100%" alt="سيف المليكي | Saif Al-Mulaiki · Software developer and 3D designer" src="https://raw.githubusercontent.com/almlykysyf0-dot/saif-3d/main/assets/banner.png"></a>
 
-<p align="center"><a href="https://saif-al-mulaiki.velvetgame5.chatgpt.site/?lang=ar"><strong>معرض أعمالي</strong></a> &nbsp; · &nbsp; <a href="https://saif-al-mulaiki.velvetgame5.chatgpt.site/cv/ar.html">سيرتي الذاتية</a> &nbsp; · &nbsp; <a href="https://saif-al-mulaiki.velvetgame5.chatgpt.site/?lang=en"><strong>Portfolio</strong></a> &nbsp; · &nbsp; <a href="https://saif-al-mulaiki.velvetgame5.chatgpt.site/cv/en.html">English CV</a></p>
-<p align="center"><a href="https://github.com/almlykysyf0-dot/saif-3d/blob/main/projects/README.md"><strong>المشاريع داخل GitHub</strong></a> &nbsp; · &nbsp; <a href="https://github.com/almlykysyf0-dot/saif-3d/blob/main/cv/Saif-Al-Mulaiki-AR.pdf">السيرة العربية PDF</a> &nbsp; · &nbsp; <a href="https://github.com/almlykysyf0-dot/saif-3d/blob/main/cv/Saif-Al-Mulaiki-EN.pdf">English CV PDF</a></p>
+<p align="center"><a href="https://saif-projects.lyricalbagel4.chatgpt.site/waqar/"><strong>وقار</strong></a> &nbsp; · &nbsp; <a href="https://saif-projects.lyricalbagel4.chatgpt.site/safarko/"><strong>سفركو</strong></a> &nbsp; · &nbsp; <a href="https://saif-al-mulaiki.velvetgame5.chatgpt.site/?lang=ar">معرض أعمالي</a> &nbsp; · &nbsp; <a href="https://saif-al-mulaiki.velvetgame5.chatgpt.site/?lang=en">Portfolio</a> &nbsp; · &nbsp; <a href="https://github.com/almlykysyf0-dot/saif-3d/blob/main/cv/Saif-Al-Mulaiki-AR.pdf">سيرتي الذاتية</a> &nbsp; · &nbsp; <a href="https://github.com/almlykysyf0-dot/saif-3d/blob/main/cv/Saif-Al-Mulaiki-EN.pdf">English CV</a></p>
+
+<h2 dir="rtl">وقار وسفركو، من أكثر مشاريعي التي أعتز بها</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top" dir="rtl">
+<a href="https://saif-projects.lyricalbagel4.chatgpt.site/safarko/"><img width="100%" src="https://raw.githubusercontent.com/almlykysyf0-dot/saif-3d/main/assets/safarko-cover.jpg" alt="سفركو · Safarko"></a>
+<p dir="rtl"><a href="https://saif-projects.lyricalbagel4.chatgpt.site/safarko/"><strong>سفركو · Safarko</strong></a></p>
+<p dir="rtl">كيف تُدار الرحلة من اختيار المقعد حتى انطلاق الحافلة؟</p>
+<p dir="rtl"><a href="https://saif-projects.lyricalbagel4.chatgpt.site/safarko/"><strong>جولة في الواجهات</strong></a> · <a href="https://github.com/almlykysyf0-dot/saif-3d/blob/main/projects/safarko.md">الصور على GitHub</a></p>
+</td>
+<td width="50%" valign="top" dir="rtl">
+<a href="https://saif-projects.lyricalbagel4.chatgpt.site/waqar/"><img width="100%" src="https://raw.githubusercontent.com/almlykysyf0-dot/saif-3d/main/assets/waqar-cover.jpg" alt="وقار · WAQAR"></a>
+<p dir="rtl"><a href="https://saif-projects.lyricalbagel4.chatgpt.site/waqar/"><strong>وقار · WAQAR</strong></a></p>
+<p dir="rtl">كيف ينتقل طلب من شاشة المتسوّق إلى فريق المتجر والسائق؟</p>
+<p dir="rtl"><a href="https://saif-projects.lyricalbagel4.chatgpt.site/waqar/"><strong>جولة في الواجهات</strong></a> · <a href="https://github.com/almlykysyf0-dot/saif-3d/blob/main/projects/waqar.md">الصور على GitHub</a></p>
+</td>
+</tr>
+</table>
+
+<p dir="rtl">هذه واجهات من المشروعين الأصليين. أشارك التصميم وتجربة الاستخدام، وأحتفظ بالشيفرة المصدرية لكليهما في مستودعين خاصين.</p>
 
 <h2 dir="rtl">أهلًا، أنا سيف المليكي 👋</h2>
 <p dir="rtl">مطوّر برمجيات ومصمّم تجارب ثلاثية الأبعاد. أحب أن أجرّب ما أقرأ عنه وأحوّله إلى شيء يمكن للآخرين استخدامه. قادني الفضول حول إيماءات لوحة اللمس إلى بناء «تاكتورا»، وحوّلت دراستي للشبكات العصبية إلى مختبر تفاعلي بالعربية.</p>
@@ -20,23 +40,16 @@ I build software and interactive 3D experiences. My projects range from small Wi
 
 <p align="center"><a href="https://saif-al-mulaiki.velvetgame5.chatgpt.site/demos/kinza.html"><strong>جرّب كينزا 3D</strong></a> &nbsp; · &nbsp; <a href="https://saif-al-mulaiki.velvetgame5.chatgpt.site/demos/vision.html"><strong>افتح مختبر الرؤية</strong></a></p>
 
-<h2 dir="rtl">وقار وسفركو ومكتبة رِواق</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top" align="center"><a href="https://github.com/almlykysyf0-dot/saif-3d/blob/main/projects/riwaq.md"><img width="100%" src="https://raw.githubusercontent.com/almlykysyf0-dot/saif-3d/main/projects/previews/riwaq.jpg" alt="مكتبة رِواق · Riwaq"></a><br><a href="https://github.com/almlykysyf0-dot/saif-3d/blob/main/projects/riwaq.md"><strong>مكتبة رِواق</strong></a><br><sub>Riwaq</sub></td>
-<td width="33%" valign="top" align="center"><a href="https://github.com/almlykysyf0-dot/saif-3d/blob/main/projects/safarko.md"><img width="100%" src="https://raw.githubusercontent.com/almlykysyf0-dot/saif-3d/main/projects/previews/safarko.jpg" alt="سفركو · Safarko"></a><br><a href="https://github.com/almlykysyf0-dot/saif-3d/blob/main/projects/safarko.md"><strong>سفركو</strong></a><br><sub>Safarko</sub></td>
-<td width="33%" valign="top" align="center"><a href="https://github.com/almlykysyf0-dot/saif-3d/blob/main/projects/waqar.md"><img width="100%" src="https://raw.githubusercontent.com/almlykysyf0-dot/saif-3d/main/projects/previews/waqar.jpg" alt="وقار · WAQAR"></a><br><a href="https://github.com/almlykysyf0-dot/saif-3d/blob/main/projects/waqar.md"><strong>وقار</strong></a><br><sub>WAQAR</sub></td>
-</tr>
-</table>
-
 <h2 dir="rtl">مشاريع أخرى</h2>
 
 | Project | الفكرة | التقنية |
 | --- | ---: | --- |
+| [Riwaq · مكتبة رِواق](https://github.com/almlykysyf0-dot/saif-3d/blob/main/projects/riwaq.md) | إدارة الكتب والإعارات والمبيعات | C# · .NET |
 | [TACTORA · تاكتورا](https://github.com/almlykysyf0-dot/saif-3d/blob/main/projects/tactora.md) | حواف لوحة اللمس كأزرار تحكّم | Flutter Desktop · C++17 |
 | [Nexora · نيكسورا](https://github.com/almlykysyf0-dot/saif-3d/blob/main/projects/nexora.md) | استهلاك الإنترنت وباقات البيانات | Flutter · Android |
 | [Parcel Delivery · توصيل الشحنات](https://github.com/almlykysyf0-dot/saif-3d/blob/main/projects/parcels.md) | تتبّع مراحل التوصيل | UI Design · Prototyping |
 | [Game prototype · تجربة ألعاب](https://github.com/almlykysyf0-dot/saif-3d/blob/main/projects/game.md) | قيد التطوير | Unreal Engine 5 |
 
-<p align="center"><a href="https://github.com/almlykysyf0-dot/saif-3d">مستودع المعرض</a> &nbsp; · &nbsp; <a href="https://github.com/almlykysyf0-dot/saif-3d/blob/main/projects/README.md">كل المشاريع على GitHub</a></p>
+<p align="center"><a href="https://github.com/almlykysyf0-dot/saif-3d/blob/main/projects/README.md">الصور على GitHub</a> &nbsp; · &nbsp; <a href="https://saif-al-mulaiki.velvetgame5.chatgpt.site/cv/ar.html">السيرة التفاعلية</a> &nbsp; · &nbsp; <a href="https://saif-al-mulaiki.velvetgame5.chatgpt.site/cv/en.html">Interactive CV</a></p>
+
+<p align="center"><a href="https://github.com/almlykysyf0-dot/saif-3d">مستودع المعرض</a> &nbsp; · &nbsp; <a href="https://saif-projects.lyricalbagel4.chatgpt.site/">وقار وسفركو</a></p>
